@@ -1,1 +1,1 @@
-{"name":"copilot-plugins","plugins":[{"name":"notes-plugin","source":"./tools/notes-plugin"}]}
+{"name":"notes-market","plugins":[{"name":"notes-plugin","source":"./tools/notes-plugin"},{"name":"notes-tools2","source":"./tools/notes-tools2"}]}
